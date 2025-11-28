@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo de los Gatos</title>
+    <link rel="icon" type="image/svg+xml" href="imagenes/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="titulo-animado">Mundo de los Gatos</h1>
+            <div class="banner">
+                <img src="imagenes/pexels-chevonrossouw-2558605.jpg" alt="Gato 1">
+                <img src="imagenes/pexels-ezz7-979503.jpg" alt="Gato 2">
+                <img src="imagenes/pexels-pixabay-416160.jpg" alt="Gato 3">
+            </div>
+        </header>
+
+        <main>
+            <section class="degradado">
+                <h2>El Rincón de los Gatos</h2>
+            </section>
+            <div class="columnas">
+                <article class="columna">
+                    <img src="imagenes/gato1.jpg" alt="Gato comiendo">
+                    <h3>Alimentación y Cuidados</h3>
+                    <p>Qué deben comer y qué no. Alimentos peligrosos como chocolate, cebolla y uva. Cantidades recomendadas según edad.</p>
+                </article>
+                <article class="columna">
+                    <img src="imagenes/gato2.jpg" alt="Gato curioso">
+                    <h3>Curiosidades</h3>
+                    <p>Los gatos pueden saltar siete veces su altura, pasan hasta el 70% de su vida durmiendo y pueden sentir los terremotos con antelación.</p>
+                </article>
+                <article class="columna formulario-columna">
+                    <h3>Adopción Responsable</h3>
+                    <p>¿Quieres adoptar un gatito? Déjanos tus datos:</p>
+                    <form name="formulario" method="get">
+                        <div class="campo">
+                            <label for="nombre">Nombre</label>
+                            <input class="campo-input" type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input class="campo-input" type="email" id="email" name="correo" placeholder="nombre@dominio.com" required>
+                        </div>
+                        <div class="campo">
+                            <input class="campo-button" type="submit" name="enviar" value="Enviar">
+                        </div>
+                    </form>
+                </article>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="footer-content">
+                <div class="footer-info">
+                    <address>
+                        <p><i class="fas fa-map-marker-alt"></i> Explanada Costa Verde, Magdalena del Mar</p>
+                        <p><i class="fas fa-phone"></i> +51 947392102</p>
+                        <p><i class="fas fa-envelope"></i> contact@condorxtreme.com</p>
+                    </address>
+                </div>
+                <nav class="redes-sociales">
+                    <p>Síguenos en redes sociales:</p>
+                    <ul class="redes-list">
+                        <li><a href="https://web.facebook.com/condorXtreme" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.instagram.com/condor_xtreme" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://api.whatsapp.com/send/?phone=51947392102" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></li>
+                        <li><a href="https://www.youtube.com/condorxtremeperu" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </nav>
+            </div>
+                    <h4>© El rincon de los gatos - Todos los derechos reservados</h4>
+
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
